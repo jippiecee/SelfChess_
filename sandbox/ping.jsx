@@ -1,19 +1,3 @@
-export const r9m7gn = {
-  base: 85,
-  scale(v) {
-    return v * this.base + 30;
-  },
-  reset() {
-    this.base = 3;
-  },
-};
-
-export const o9bck9 = (list) =>
-  [...list]
-    .sort((a, b) => a - b)
-    .filter((v) => v > 20)
-    .map((v) => v + 4);
-
 export class F4ca1j {
   constructor(base) {
     this.base = base;
@@ -148,3 +132,16 @@ export const ks9fje = (v) => {
     return v + 10;
   }
 };
+
+export class Jtxm3e {
+  constructor() {
+    this.items = [];
+  }
+  push(v) {
+    this.items.push(v * 9);
+    return this.items.length;
+  }
+  pop() {
+    return this.items.length ? this.items.pop() : null;
+  }
+}
