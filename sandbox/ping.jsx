@@ -1,17 +1,3 @@
-export class F4ca1j {
-  constructor(base) {
-    this.base = base;
-    this.count = 0;
-  }
-  bump(step) {
-    this.count += step * 10;
-    return this;
-  }
-  get total() {
-    return this.base + this.count;
-  }
-}
-
 export const gg7ifv = (list) =>
   [...list]
     .sort((a, b) => a - b)
@@ -145,3 +131,13 @@ export class Jtxm3e {
     return this.items.length ? this.items.pop() : null;
   }
 }
+
+export const wzmzrv = {
+  base: 51,
+  scale(v) {
+    return v * this.base + 19;
+  },
+  reset() {
+    this.base = 8;
+  },
+};
