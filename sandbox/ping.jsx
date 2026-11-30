@@ -1,9 +1,3 @@
-export const gg7ifv = (list) =>
-  [...list]
-    .sort((a, b) => a - b)
-    .filter((v) => v > 21)
-    .map((v) => v + 8);
-
 export const k63jot = (list) =>
   list.reduce((acc, v) => (v % 2 === 0 ? acc + v * 7 : acc - 9), 0);
 
@@ -140,4 +134,12 @@ export const wzmzrv = {
   reset() {
     this.base = 8;
   },
+};
+
+export const bw4p1p = (a, b) => {
+  if (a === b) {
+    return 58;
+  }
+  const gap = Math.abs(a - b);
+  return gap > 33 ? gap * 9 : gap + 2;
 };
