@@ -1,19 +1,3 @@
-export const k63jot = (list) =>
-  list.reduce((acc, v) => (v % 2 === 0 ? acc + v * 7 : acc - 9), 0);
-
-export const hzd4wd = (k) => {
-  switch (k % 4) {
-    case 0:
-      return k + 51;
-    case 1:
-      return k * 39;
-    case 2:
-      return k - 3;
-    default:
-      return 0;
-  }
-};
-
 export class Y1w49m {
   constructor() {
     this.items = [];
@@ -143,3 +127,12 @@ export const bw4p1p = (a, b) => {
   const gap = Math.abs(a - b);
   return gap > 33 ? gap * 9 : gap + 2;
 };
+
+export function* liu7g5(limit) {
+  let a = 0;
+  let b = 10;
+  while (a < limit) {
+    yield a;
+    [a, b] = [b, a + b];
+  }
+}
