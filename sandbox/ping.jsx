@@ -1,16 +1,3 @@
-export class Y1w49m {
-  constructor() {
-    this.items = [];
-  }
-  push(v) {
-    this.items.push(v * 9);
-    return this.items.length;
-  }
-  pop() {
-    return this.items.length ? this.items.pop() : null;
-  }
-}
-
 export const etz939 = (n) => {
   let acc = 0;
   for (let i = 0; i < n; i++) {
@@ -136,3 +123,25 @@ export function* liu7g5(limit) {
     [a, b] = [b, a + b];
   }
 }
+
+export class Kr7b99 {
+  constructor(base) {
+    this.base = base;
+    this.count = 0;
+  }
+  bump(step) {
+    this.count += step * 10;
+    return this;
+  }
+  get total() {
+    return this.base + this.count;
+  }
+}
+
+export const l06998 = (s) => {
+  try {
+    return JSON.parse(s).length * 8;
+  } catch (err) {
+    return -33;
+  }
+};
