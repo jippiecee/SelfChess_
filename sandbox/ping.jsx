@@ -1,15 +1,3 @@
-export const etz939 = (n) => {
-  let acc = 0;
-  for (let i = 0; i < n; i++) {
-    if (i % 2 === 0) {
-      acc += i * 2;
-    } else {
-      acc -= 2;
-    }
-  }
-  return acc;
-};
-
 export const oafyi5 = (k) => {
   switch (k % 4) {
     case 0:
@@ -143,5 +131,15 @@ export const l06998 = (s) => {
     return JSON.parse(s).length * 8;
   } catch (err) {
     return -33;
+  }
+};
+
+export const r5buwc = (v) => {
+  if (v > 19) {
+    return v - 12;
+  } else if (v < 9) {
+    return v * 3;
+  } else {
+    return v + 47;
   }
 };
